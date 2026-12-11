@@ -207,92 +207,32 @@ footer {
     box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
 }
 
-/* Keep the class page's existing design while sharing the project stylesheet. */
-.classes-page {
-    background: #f4f7fc;
-    color: #263449;
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-
-.classes-page .site-navbar,
-.classes-page footer {
-    background: #173d78;
-}
-
-.classes-page .site-navbar .navbar-brand {
-    letter-spacing: 0.02em;
-}
-
-.classes-page .site-navbar .nav-link {
-    border-radius: 0.5rem;
-    color: rgba(255, 255, 255, 0.82);
-}
-
-.classes-page .site-navbar .nav-link:hover,
-.classes-page .site-navbar .nav-link.active {
-    background: rgba(255, 255, 255, 0.14);
-    color: #fff;
-}
-
-.classes-page .page-heading {
-    background: linear-gradient(135deg, #2457a7, #477fca);
-    color: #fff;
-}
-
-.classes-page .page-heading p {
-    color: rgba(255, 255, 255, 0.85);
-    max-width: 42rem;
-}
-
-.classes-page .class-card {
+.class-card {
     border: 0;
-    border-radius: 1rem;
-    box-shadow: 0 0.5rem 1.5rem rgba(31, 57, 91, 0.1);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0002;
     overflow: hidden;
     transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
 
-.classes-page .class-card:hover {
+.class-card:hover {
     box-shadow: 0 1rem 2rem rgba(31, 57, 91, 0.18);
-    transform: translateY(-6px);
+    transform: translateY(-4px);
 }
 
-.classes-page .class-card img {
+.class-card img {
     height: 220px;
     object-fit: cover;
 }
 
-.classes-page .class-card .card-body {
+.class-card .card-body {
     padding: 1.5rem;
 }
 
-.classes-page .btn-school {
-    background: #2457a7;
-    border-color: #2457a7;
-    color: #fff;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-}
-
-.classes-page .btn-school:hover,
-.classes-page .btn-school:focus-visible {
-    background: #173d78;
-    border-color: #173d78;
-    color: #fff;
-    transform: translateY(-2px);
-}
-
-.classes-page footer {
-    color: rgba(255, 255, 255, 0.8);
-}
-
-.classes-page footer a {
-    color: #fff;
-}
-
 @media (prefers-reduced-motion: reduce) {
-    .classes-page *,
-    .classes-page *::before,
-    .classes-page *::after {
+    *,
+    *::before,
+    *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
